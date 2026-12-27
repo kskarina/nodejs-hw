@@ -25,3 +25,5 @@ NODE_ENV=development
 | GET   | `/test-error`    | 500, `{ "message": "Simulated server error" }` |
 
 Будь-який інший маршрут повертає 404 `{ "message": "Route not found" }`.
+
+У режимі production (`NODE_ENV=production`, як на Render) обробник помилок не показує текст помилки, тому `/test-error` повертає 500 `{ "message": "Something went wrong. Please try again later." }`.
